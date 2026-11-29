@@ -1,0 +1,68 @@
+# MAAD AI Enterprise Infrastructure, Security and AI
+# Repository security and exclusion policy
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.key
+*.pem
+*.pfx
+*.p12
+*.kdbx
+
+# Virtual machines and installation media
+*.iso
+*.vhd
+*.vhdx
+*.avhdx
+*.vmdk
+*.vmem
+*.vmrs
+*.vmcx
+*.ova
+*.ovf
+*.qcow2
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Network captures and sensitive backups
+*.pcap
+*.pcapng
+*.bak
+*.backup
+
+# Logs and temporary files
+*.log
+*.tmp
+logs/
+temp/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Development environments
+.vscode/
+.idea/
+node_modules/
+
+# Private laboratory data
+private/
+lab-data/
